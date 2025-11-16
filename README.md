@@ -22,5 +22,3 @@ Aplicación Android nativa desarrollada en Kotlin que cumple con los requisitos 
     *   **Editar** un curso existente.
     *   **Eliminar** un curso de la lista.
 5.  Se incluye un botón para **Cerrar Sesión**, que devuelve al usuario a la pantalla de Login.
-
-*(Aquí puedes añadir las capturas o el vídeo que te pide el enunciado)*
