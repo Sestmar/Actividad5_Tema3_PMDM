@@ -1,0 +1,13 @@
+# Ficheros generados por Android Studio y Gradle
+.gradle
+.idea/
+build/
+*.iml
+local.properties
+
+# Ficheros sensibles que NUNCA deben subirse
+google-services.json
+
+# Ficheros de sistema operativo
+.DS_Store
+Thumbs.db
